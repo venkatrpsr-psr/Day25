@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Careers</title>
+  <link rel="stylesheet" href="../css/careers.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">
+  <img src="../images/322343.png" alt="Oppty Logo">
+</div>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="../html/aboutus.html">About Us</a>
+    <a href="../html/ourservices.html">Our Services</a>
+    <a href="../html/contactus.html">Contact Us</a>
+    <a href="#">Careers</a>
+    <a href="../html/academy.html" class="btn">Academy</a>
+    <a href="../index.html" class="btn">Training Partner</a>
+  </nav>
+
+  <div class="header-call">
+  <span class="phone-icon">📞</span>
+  <a href="tel:+919491209900">+91 94912 09900</a>
+</div>
+</header>
+
+<section class="career-hero">
+  <div class="hero-overlay">
+    <h1>CAREERS</h1>
+    <p><span>HOME</span> / CAREERS</p>
+  </div>
+</section>
+
+<section class="career-content">
+  <div class="content-left">
+    <div class="icon">💡</div>
+    <h2>Join the <span>Future</span> at<br>Oppty TechHub</h2>
+  </div>
+
+  <div class="content-right">
+    <p>
+      Launch your career with a dynamic team passionate about innovation and growth.
+      At Oppty TechHub, we offer exciting opportunities in IT, AI, web development,
+      and more—empowering you to shape the future while growing professionally in a
+      collaborative, forward-thinking environment.
+    </p>
+  </div>
+</section><br><br>
+
+<section class="form-section">
+    <div class="form-outer-container">
+    <div class="form-card">
+        <form id="partnerForm">
+
+            <label>Email*</label>
+            <input type="email" id="email" required>
+
+            <label>Who are you*</label>
+            <select id="role" required>
+                <option value="">Select</option>
+                <option>Student</option>
+                <option>College</option>
+                <option>University</option>
+                <option>Institute</option>
+            </select>
+
+            <label>Name of the College/University/Institute*</label>
+            <input type="text" id="institute" required>
+
+            <label>Contact Person*</label>
+            <select id="contactPerson" required>
+                <option>Principal</option>
+                <option>Dean</option>
+                <option>HOD</option>
+                <option>Placement Officer</option>
+            </select>
+
+            <label>Designation*</label>
+            <input type="text" id="designation" required>
+
+            <label>Contact Number*</label>
+            <input type="tel" id="phone" required pattern="[0-9]{10}">
+
+           <label>Services Required*</label>
+
+<div class="services-grid">
+    <label><input type="checkbox" value="CRT"> CRT Training</label>
+    <label><input type="checkbox" value="Technical"> Technical Training</label>
+    <label><input type="checkbox" value="Both"> Both Technical & CRT Training</label>
+    <label><input type="checkbox" value="Placement"> Placement Drive</label>
+</div>
+
+
+            <label>Website Link*</label>
+            <input type="url" id="website" required>
+
+            <label>Submit your College/University/Institute Profile (PDF/DOC)</label>
+            <input type="file" id="file" accept=".pdf,.doc,.docx">
+
+            <button class="submit1">Submit</button>
+
+        </form>
+        </div>
+    </div>
+
+</section>
+
+
+
+<script>document.getElementById("partnerForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const email = document.getElementById("email").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const checkboxes = document.querySelectorAll(".checkbox-group input:checked");
+
+    if (checkboxes.length === 0) {
+        alert("Please select at least one service.");
+        return;
+    }
+
+    if (phone.length !== 10) {
+        alert("Enter a valid 10-digit contact number.");
+        return;
+    }
+
+    alert("Form submitted successfully ✅");
+
+   
+    this.reset();
+});</script>
+
+
+
+<section class="logo-section">
+  <div class="logo-container">
+    <img src="../images/o1-150x150.png" alt="ITC Infotech">
+    <img src="../images/o2-150x150.png" alt="IBM">
+    <img src="../images/o3-150x150.png" alt="Foundit">
+    <img src="../images/o4-150x150.png" alt="AU Bank">
+    <img src="../images/o5-150x150.png" alt="Hetero">
+    <img src="../images/apollo-pharmacy-logo-150x150.png" alt="HCL">
+    <img src="../images/o7-150x150.png" alt="Genpact">
+    <img src="../images/o8-150x150.png" alt="G4S">
+    <img src="../images/o9-150x150.png" alt="G4S">
+  </div>
+</section>
+
+<footer class="footer">
+
+  <div class="footer-top">
+
+    
+    <div class="footer-col brand">
+      <img src="../images/322343.png" alt="Oppty Logo" class="logo">
+      <p>
+        Power up your success with innovative IT, BPO, E-commerce,
+        Web Development, and AI solutions tailored to your vision.
+      </p>
+    </div>
+
+   
+    <div class="footer-col">
+      <h4>HYDERABAD LOCATIONS</h4>
+      <p>
+        Hyderabad - Flat number 601,<br>
+        Mahitha's Green Galaxy, CGID Colony,<br>
+        NRSA Colony, Bagath Singh Nagar Phase 2,<br>
+        Kukatpally, Hyderabad,<br>
+        Telangana 500085
+      </p>
+    </div>
+
+
+    <div class="footer-col">
+      <h4>UDAIPUR LOCATIONS</h4>
+      <p>
+        Udaipur - Plot No: 26, 100 Feet Rd,<br>
+        Shobhagpura, Udaipur,<br>
+        Rajasthan 313011
+      </p>
+    </div>
+
+ 
+    <div class="footer-col">
+      <h4>CONTACT US</h4>
+      <p>info@oppty.in</p>
+      <p>+91-9491209900</p>
+    </div>
+
+
+    <div class="footer-col">
+      <h4>QUICK LINKS</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Careers</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="cert-strip">
+    <img src="../images/png-clipart-government-of-india-ministry-of-micro-small-and-medium-enterprises-small-business-india-text-logo__1_-removebg-preview.png"alt="MSME">
+    <img src="../images/Ministry-for-Corporate-AffairS-1-removebg-preview.png" alt="MCA">
+    <img src="../images/36662669-1685562943668-bf31f5769c66e.jpg" alt="Startup India">
+  </div>
+
+  <div class="footer-bottom">
+     © 2025 Oppty. All Rights Reserved.
+  </div>
+
+</footer>
+
+</body>
+</html>
